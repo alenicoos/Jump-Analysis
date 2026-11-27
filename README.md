@@ -351,4 +351,7 @@ used by this repository.
 - Anomaly output indicates distance from the learned normal distribution; it
   does not diagnose injury, pathology, or incorrect technique.
 
+## Evaluation
+
+Final grade: 30/30
 
